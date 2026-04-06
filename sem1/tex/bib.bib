@@ -1,0 +1,49 @@
+@misc{korobeynikov2010computationspaceefficientimplementationssa,
+      title={{C}omputation- and {S}pace-{E}fficient {I}mplementation of {SSA}}, 
+      author={Anton Korobeynikov},
+      year={2010},
+      eprint={0911.4498},
+      archivePrefix={arXiv},
+      primaryClass={cs.NA},
+      url={https://arxiv.org/abs/0911.4498}, 
+}
+@article{Larsen_1998, title={Lanczos Bidiagonalization With Partial Reorthogonalization}, volume={27}, url={https://tidsskrift.dk/daimipb/article/view/7070}, DOI={10.7146/dpb.v27i537.7070}, abstractNote={A partial reorthogonalization procedure (BPRO) for maintaining semi-orthogonality among the left and right Lanczos vectors in the Lanczos bidiagonalization (LBD) is presented. The resulting algorithm is mathematically equivalent to the symmetric Lanczos algorithm with partial reorthogonalization (PRO) developed by Simon but works directly on the Lanczos bidiagonalization of A. For computing the singular values and vectors of a large sparse matrix with high accuracy, the BPRO algorithm uses only half the amount of storage and a factor of 3-4 less work compared to methods based on PRO applied to an equivalent symmetric system. Like PRO the algorithm presented here is based on simple recurrences which enable it to monitor the loss of orthogonality among the Lanczos vectors directly without forming inner products. These recurrences are used to develop a Lanczos bidiagonalization algorithm with partial reorthogonalization which has been implemented in a MATLAB package for sparse SVD and eigenvalue problems called PROPACK. Numerical experiments with the routines from PROPACK are conducted using a test problem from inverse helioseismology to illustrate the properties of the method. In addition a number of test matrices from the Harwell-Boeing collection are used to compare the accuracy and efficiency of the MATLAB implementations of BPRO and PRO with the svds routine in MATLAB 5.1, which uses an implicitly restarted Lanczos algorithm.}, number={537}, journal={DAIMI Report Series}, author={Larsen, Rasmus Munk}, year={1998}, month={Dec.} }
+
+@book{saad2011numerical,
+  title={Numerical Methods for Large Eigenvalue Problems},
+  author={Saad, Yousef},
+  year={2011},
+  publisher={SIAM},
+  address={Philadelphia, PA},
+  edition={Revised}
+}
+
+@article{trlan,
+author = {Wu, Kesheng and Simon, Horst},
+title = {Thick-Restart Lanczos Method for Large Symmetric Eigenvalue Problems},
+journal = {SIAM Journal on Matrix Analysis and Applications},
+volume = {22},
+number = {2},
+pages = {602-616},
+year = {2000},
+doi = {10.1137/S0895479898334605},
+
+URL = { 
+    
+        https://doi.org/10.1137/S0895479898334605
+    
+    
+
+},
+eprint = { 
+    
+        https://doi.org/10.1137/S0895479898334605
+    
+    
+
+}
+,
+    abstract = { In this paper, we propose a restarted variant of the Lanczos method for symmetric eigenvalue problems named the thick-restart Lanczos method. This new variant is able to retain an arbitrary number of Ritz vectors from the previous iterations with a minimal restarting cost. Since it restarts with Ritz vectors, it is simpler than similar methods, such as the implicitly restarted Lanczos method. We carefully examine the effects of the floating-point round-off errors on stability of the new algorithm and present an implementation of the partial reorthogonalization scheme that guarantees accurate Ritz values with a minimal amount of reorthogonalization. We also show a number of heuristics on deciding which Ritz pairs to save during restart in order to maximize the overall performance of the thick-restart Lanczos method. }
+}
+
+
